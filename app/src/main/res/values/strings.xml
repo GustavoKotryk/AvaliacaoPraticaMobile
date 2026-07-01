@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">avaliacao-pratica-01</string>
+    <string name="titulo_main">Monitoramento da Produção</string>
+    <string name="hint_linha">Linha de Produção</string>
+    <string name="hint_operador">Operador</string>
+    <string name="titulo_contador">Peças Produzidas</string>
+    <string name="contador_inicial">0</string>
+    <string name="contador_valor">%1$d</string>
+    <string name="btn_iniciar">Iniciar Produção</string>
+    <string name="btn_registrar_peca">Registrar Peça</string>
+    <string name="btn_finalizar">Finalizar Produção</string>
+    <string name="titulo_relatorio">Relatório Estatístico</string>
+    <string name="label_linha">LINHA</string>
+    <string name="label_operador">OPERADOR</string>
+    <string name="tempo_total_inicial">0min 0s</string>
+    <string name="tempo_total_valor">%1$dmin %2$ds</string>
+    <string name="takt_time_inicial">0.00 segundos</string>
+    <string name="takt_time_valor">%1$.2f segundos</string>
+    <string name="btn_nova_producao">Nova Produção</string>
+    <string name="erro_linha_operador">Preencha a linha e o operador</string>
+</resources>
